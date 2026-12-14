@@ -14,6 +14,15 @@ For example, set strip A to **0** and strip B to **87**, then go to position **2
 
 The strips let you explore these relationships directly, from small examples to very large integer positions. The program generates only the section currently on screen.
 
+## Engineering highlights
+
+- Python/Tkinter interactive canvas with panning, zooming and direct position navigation.
+- On-demand generation of the visible strip section instead of allocating the entire integer range.
+- Integer arithmetic for square boundaries and factor-pair visualisation.
+- Automated tests for the explorer (see **Tests** below).
+
+This is the visual companion to [Brickie Sort](https://github.com/Rod-Vadar/brickie-sort).
+
 ## Getting started
 
 Install Python 3.14 with Tkinter, download this repository, and run:
